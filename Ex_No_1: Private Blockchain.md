@@ -114,7 +114,8 @@ return name;
 ```
 OUTPUT
 # Deploying Transaction in Remix
-7
+<img width="2814" height="1566" alt="Screenshot 2026-11-04 135241" src="https://github.com/user-attachments/assets/6458b8ab-a397-4e9f-862c-76a23918013a" />
+
 # Contract Creation Output in Command Prompt
 <img width="1180" height="492" alt="image" src="https://github.com/user-attachments/assets/fc0eaa31-1340-4c3e-8410-3ca49a1f4dcd" />
 
